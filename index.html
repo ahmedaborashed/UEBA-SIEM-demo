@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UEBA-SIEM</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><div class="brand">UEBA<b>/</b>SIEM</div><a href="index.html" class="on">OVERVIEW</a><a href="incidents.html" class="">INCIDENTS</a><a href="evaluation.html" class="">EVALUATION</a><span class="tag mono">DESIGN DEMO · NO ENGINE CODE</span></nav>
+<header class="hero"><div class="wrap"><small>INSIDER THREAT DETECTION · PYTHON</small>
+<h1>Catch the <em>insider</em><br>before the<br>data leaves</h1>
+<p>UEBA-SIEM reads logon, USB and web logs, learns what normal looks like for each person, and turns scattered odd events into one correlated incident with a risk score and a response plan.</p></div></header>
+<div class="stats"><div class="hot"><b>70/70</b><span>LABELED INSIDERS DETECTED</span></div><div><b>16.2%</b><span>BENIGN USERS FLAGGED (151 / 930)</span></div><div><b>1,000</b><span>USERS IN THE REAL DATASET</span></div><div><b>16</b><span>UNIT TESTS PASSING</span></div></div>
+<section class="blk"><div class="wrap"><h2>How it <i>works</i></h2><p class="lead">Five stages, one direction. Each stage hands a cleaner picture to the next.</p>
+<div class="pipe">
+<div><span class="n">01</span><h3>Ingest</h3><p>Logon, device (USB) and HTTP logs are parsed into one event stream.</p></div>
+<div><span class="n">02</span><h3>Baseline</h3><p>Each user gets a personal baseline: usual hours, usual USB days.</p></div>
+<div><span class="n">03</span><h3>Detect</h3><p>Rules flag off-hours logons, USB bursts, blocklisted and file-sharing sites.</p></div>
+<div><span class="n">04</span><h3>Correlate</h3><p>Findings for the same user inside a time window merge into one chain.</p></div>
+<div><span class="n">05</span><h3>Respond</h3><p>A scored incident, a timeline and recommended actions for the analyst.</p></div>
+</div>
+<div class="rules">
+<div class="rule"><h4>Off-hours logon</h4><p>Fires outside nine to five, unless the user's own history shows regular late work.</p><span class="k">PER-USER BASELINE</span></div>
+<div class="rule"><h4>USB burst</h4><p>The bar is personal: the user's own heaviest normal day, plus a margin.</p><span class="k">PER-USER BASELINE</span></div>
+<div class="rule"><h4>Web risk</h4><p>Blocklisted domains and file-sharing sites add points when chained with other findings.</p><span class="k">CHAINED SIGNALS</span></div>
+</div></div></section>
+<section class="blk"><div class="wrap"><h2>Explore the <i>demo</i></h2><p class="lead">Two screens built from real output of the engine on the CERT r4.2 release.</p>
+<p><a href="incidents.html" class="mono" style="font-weight:900;color:var(--ink)">→ OPEN THE INCIDENT CONSOLE</a><br><br><a href="evaluation.html" class="mono" style="font-weight:900;color:var(--ink)">→ READ THE EVALUATION</a></p></div></section>
+<footer><div class="wrap"><b>UEBA-SIEM</b> by Ahmed Abo Rashed. Public design demo: the detection engine and source code are kept in a private repository. Figures come from a real run on the CERT Insider Threat dataset r4.2.</div></footer></body></html>
