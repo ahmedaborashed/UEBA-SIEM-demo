@@ -1,9 +1,11 @@
-# UEBA-SIEM (public design demo)
+# UEBA-SIEM — design demo
 
-Insider-threat detection pipeline: logon, USB and web logs -> per-user baselines -> detection rules -> correlated incidents -> response plan.
+A static, design-only copy of the UEBA-SIEM analyst console: 8 pages plus every incident
+detail page, built from the real console's templates and stylesheets.
 
-This repo is a design-only demo. The engine and source code live in a private repository.
+**No backend, no database, no engine code.** Forms are inert, the pipeline button is disabled,
+and the data shown is the console's demo corpus. The full project lives in a private repository.
 
-Real results on the CERT Insider Threat dataset r4.2: 70/70 labeled insiders detected, 16.2% of benign users flagged (151/930).
+Live: https://ahmedaborashed.github.io/UEBA-SIEM-demo/
 
-Live demo: https://ahmedaborashed.github.io/UEBA-SIEM-demo/
+Pages: overview, incidents, users, rules, CERT results, AI model, security, engine & API.
